@@ -33,6 +33,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **PowerShell** — Object-oriented Windows system administration and automation
 * **Batchfile** — Native Windows Command Prompt (`.bat`/`.cmd`) quick scripts
 * **SQL** — Relational database querying, schema design, and data management
+* **Wolfram** — A powerful computational knowledge engine
 
 ### Runtimes, Toolchains & Package Managers
 * **Python (`3.11`, `3.12`, `3.14`), IDLE & Python Install Manager** — Core scripting & backend runtimes
