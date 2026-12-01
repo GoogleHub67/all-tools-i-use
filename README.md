@@ -41,7 +41,7 @@ Contains the catalog of all consumer apps, desktop software, structural systems,
 * **Ecosystem Utilities:** Deep directory storage analytics tools, backup managers, file archivers, system memory management extensions, and uninstallation helpers.
 * **Specialized Software:** Complete hardware tracking engines, automated communication frameworks, media rendering engines, and standalone desktop chess analysis structures.
 
-### 🐍 Python Package Requirements ➜ [py-packages.md](./py-packages.md)
+### 🐍 Python Package Requirements ➜ [py-packages.txt](./py-packages.txt)
 Tracks the exhaustive list of all 234 active environment packages, library models, and software development modules covering:
 * **Intelligence Layers:** Full foundational model kits, orchestration layers, specialized voice synthesizers, and media transcription engines.
 * **Web Automation:** Headless automation runtimes, asynchronous network interfaces, parsing wrappers, and request engines.
