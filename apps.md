@@ -1,95 +1,318 @@
-![7-Zip ZS](https://img.shields.io/badge/7--ZipZS-26.02ZSv1.5.7R1-blue?style=flat&logo=7-zip&logoColor=white)
-![ActivityWatch](https://img.shields.io/badge/ActivityWatch-0.13.2-blue?style=flat&logo=activitywatch&logoColor=white)
-![Arduino IDE](https://img.shields.io/badge/ArduinoIDE-2.3.8-00979D?style=flat&logo=arduino&logoColor=white)
-![AutoHotkey](https://img.shields.io/badge/AutoHotkey-2.0.26-green?style=flat&logo=autohotkey&logoColor=white)
-![Bitwarden](https://img.shields.io/badge/Bitwarden-2026.8.0-175DDC?style=flat&logo=bitwarden&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-5.2.2-F5792A?style=flat&logo=blender&logoColor=white)
-![Brave](https://img.shields.io/badge/Brave-155.1.97.59-FF1B2D?style=flat&logo=brave&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-3.13.21-000000?style=flat&logo=cursor&logoColor=white)
-![DB Browser for SQLite](https://img.shields.io/badge/DBBrowserforSQLite-3.13.1-782A4A?style=flat&logo=sqlite&logoColor=white)
-![Docker Desktop](https://img.shields.io/badge/DockerDesktop-4.82.0-2496ED?style=flat&logo=docker&logoColor=white)
-![Dropbox](https://img.shields.io/badge/Dropbox-275.4.3565-0061FF?style=flat&logo=dropbox&logoColor=white)
-![Everything](https://img.shields.io/badge/Everything-1.4.1.1032-blue?style=flat)
-![Gemini](https://img.shields.io/badge/Gemini-1.15.0-8E75C2?style=flat&logo=googlegemini&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2.55.0.2-F05032?style=flat&logo=git&logoColor=white)
-![GitHub CLI](https://img.shields.io/badge/GitHubCLI-2.100.0-181717?style=flat&logo=github&logoColor=white)
-![GitHub Desktop](https://img.shields.io/badge/GitHubDesktop-3.5.6-181717?style=flat&logo=github&logoColor=white)
-![Google Chrome](https://img.shields.io/badge/GoogleChrome-155.0.8059.84-4285F4?style=flat&logo=googlechrome&logoColor=white)
-![Google Drive](https://img.shields.io/badge/GoogleDrive-132.0.0.0-4285F4?style=flat&logo=googledrive&logoColor=white)
-![LibreOffice](https://img.shields.io/badge/LibreOffice-26.8.0.1-5C287B?style=flat&logo=libreoffice&logoColor=white)
-![Malwarebytes](https://img.shields.io/badge/Malwarebytes-5.7.2.358-00A6ED?style=flat&logo=malwarebytes&logoColor=white)
-![Microsoft Office 2024](https://img.shields.io/badge/MicrosoftOffice2024-16.0.17932-D83B01?style=flat&logo=microsoftoffice&logoColor=white)
-![Microsoft OneDrive](https://img.shields.io/badge/MicrosoftOneDrive-26.178.0913-0078D4?style=flat&logo=microsoftonedrive&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-24.19.0-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Notepad++](https://img.shields.io/badge/Notepad++-8.7.3-90E59A?style=flat&logo=notepadplusplus&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-0.40.2-000000?style=flat&logo=ollama&logoColor=white)
-![Open WebUI](https://img.shields.io/badge/OpenWebUI-0.0.20-blue?style=flat)
-![Oracle VirtualBox](https://img.shields.io/badge/OracleVirtualBox-7.2.10-183A60?style=flat&logo=virtualbox&logoColor=white)
-![PeaZip](https://img.shields.io/badge/PeaZip-11.1.0-blue?style=flat)
-![PowerToys](https://img.shields.io/badge/PowerToys-0.96.1-0078D4?style=flat)
-![Proton Drive](https://img.shields.io/badge/ProtonDrive-3.0.0-6D4AFF?style=flat&logo=proton&logoColor=white)
-![Proton Mail](https://img.shields.io/badge/ProtonMail-1.12.1-6D4AFF?style=flat&logo=protonmail&logoColor=white)
-![Proton Pass](https://img.shields.io/badge/ProtonPass-1.37.0-6D4AFF?style=flat&logo=proton&logoColor=white)
-![Proton VPN](https://img.shields.io/badge/ProtonVPN-5.1.7-6D4AFF?style=flat&logo=protonvpn&logoColor=white)
-![qBittorrent](https://img.shields.io/badge/qBittorrent-5.2.0-2F67B2?style=flat&logo=qbittorrent&logoColor=white)
-![Rclone](https://img.shields.io/badge/Rclone-1.75.1-255E79?style=flat&logo=rclone&logoColor=white)
-![Spotify](https://img.shields.io/badge/Spotify-1.2.94.583-1ED760?style=flat&logo=spotify&logoColor=black)
-![Stockfish](https://img.shields.io/badge/Stockfish-18.0-blue?style=flat)
-![TeraBox](https://img.shields.io/badge/TeraBox-1.47.0-blue?style=flat)
-![TeraCopy](https://img.shields.io/badge/TeraCopy-4.0.3.2-blue?style=flat)
-![uv](https://img.shields.io/badge/uv-0.12.7-E24A8D?style=flat)
-![Visual Studio Community 2022](https://img.shields.io/badge/VisualStudioCommunity2022-17.14.40-5C2D91?style=flat&logo=visualstudio&logoColor=white)
-![VLC media player](https://img.shields.io/badge/VLCmediaplayer-3.0.23-FF6600?style=flat&logo=vlc&logoColor=white)
-![WinRAR](https://img.shields.io/badge/WinRAR-7.23.0-blue?style=flat)
-![WizTree](https:/img.shields.io//badge/WizTree-4.31-blue?style=flat)
-![WPS Office](https://img.shields.io/badge/WPSOffice-12.1.0.29162-D4222B?style=flat&logo=wpsoffice&logoColor=white)
-![Zoom Workplace](https://img.shields.io/badge/ZoomWorkplace-6.2.50939-2D8CFF?style=flat&logo=zoom&logoColor=white)
-![Bitdefender Agent](https://img.shields.io/badge/BitdefenderAgent-27.1.1.49-red?style=flat&logo=bitdefender&logoColor=white)
-![Bitdefender VPN](https://img.shields.io/badge/BitdefenderVPN-27.3.5.11-red?style=flat&logo=bitdefender&logoColor=white)
-![BlueStacks](https://img.shields.io/badge/BlueStacks-5.22.280-12A5F4?style=flat&logo=bluestacks&logoColor=white)
-![ChessBase Reader](https://img.shields.io/badge/ChessBaseReader-14.17.0-blue?style=flat)
-![Chessmaster Grandmaster Edition](https://img.shields.io/badge/Chessmaster-1.02.0-blue?style=flat)
-![ChessX](https://img.shields.io/badge/ChessX-1.6.10-blue?style=flat)
-![DGT LiveChess](https://img.shields.io/badge/DGTLiveChess-2.2-blue?style=flat)
-![Google Earth Pro](https://img.shields.io/badge/GoogleEarthPro-7.3.7-4285F4?style=flat&logo=googleearth&logoColor=white)
-![Google Play Games](https://img.shields.io/badge/GooglePlayGames-26.10.90-4285F4?style=flat&logo=googleplay&logoColor=white)
-![Grammarly for Windows](https://img.shields.io/badge/GrammarlyforWindows-1.2.279-00F298?style=flat&logo=grammarly&logoColor=white)
-![iCloud Outlook](https://img.shields.io/badge/iCloudOutlook-15.0.0-F45233?style=flat&logo=icloud&logoColor=white)
-![ImHex](https://img.shields.io/badge/ImHex-1.39.0-blue?style=flat)
-![Java SE Development Kit 21](https://img.shields.io/badge/JavaSEJDK21-21.0.12-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Lucas Chess](https://img.shields.io/badge/LucasChess-R6.0.4-blue?style=flat)
-![MEGAsync](https://img.shields.io/badge/MEGAsync-6.6.2-E1242A?style=flat&logo=mega&logoColor=white)
-![Mem Reduct](https://img.shields.io/badge/MemReduct-3.5.2-blue?style=flat)
-![Microsoft Azure Storage Explorer](https://img.shields.io/badge/MicrosoftAzureStorageExplorer-1.20.1-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Microsoft Encarta Premium 2009](https://img.shields.io/badge/MicrosoftEncarta-2009-blue?style=flat&logo=microsoft&logoColor=white)
-![Modern CSV](https://img.shields.io/badge/ModernCSV-2.4.2-blue?style=flat)
-![Mozilla Thunderbird](https://img.shields.io/badge/MozillaThunderbird-153.0.1-0A84FF?style=flat&logo=thunderbird&logoColor=white)
-![Play Store](https://img.shields.io/badge/PlayStore-30.4.17-4285F4?style=flat&logo=googleplay&logoColor=white)
-![Proton Authenticator](https://img.shields.io/badge/ProtonAuthenticator-1.1.6-6D4AFF?style=flat&logo=proton&logoColor=white)
-![Proton Meet](https://img.shields.io/badge/ProtonMeet-1.0.9-6D4AFF?style=flat&logo=proton&logoColor=white)
-![PuTTY release 0.85](https://img.shields.io/badge/PuTTY-0.85.0-blue?style=flat&logo=putty&logoColor=white)
-![Python 3.14.0 (64-bit)](https://img.shields.io/badge/Python-3.14.0-3776AB?style=flat&logo=python&logoColor=white)
-![Recuva](https://img.shields.io/badge/Recuva-1.55-blue?style=flat)
-![Redact](https://img.shields.io/badge/Redact-0.21.31-blue?style=flat)
-![Revo Uninstaller](https://img.shields.io/badge/RevoUninstaller-2.7.0-blue?style=flat)
-![Rustup](https://img.shields.io/badge/Rustup-1.29.0-000000?style=flat&logo=rust&logoColor=white)
-![Scala CLI](https://img.shields.io/badge/ScalaCLI-1.15.0-DC322F?style=flat&logo=scala&logoColor=white)
-![Scid vs PC](https://img.shields.io/badge/ScidvsPC-4.26-blue?style=flat)
-![Supabase](https://img.shields.io/badge/Supabase-1.0.0-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![SwissManagerUniCode](https://img.shields.io/badge/SwissManagerUniCode-15.0.0-blue?style=flat)
-![Tux Paint](https://img.shields.io/badge/TuxPaint-0.9.35-blue?style=flat)
-![UltraViewer](https://img.shields.io/badge/UltraViewer-6.6.124-blue?style=flat)
-![WebCatalog](https://img.shields.io/badge/WebCatalog-77.4.0-blue?style=flat)
-![Windows Subsystem for Linux](https://img.shields.io/badge/WSL-3.0.3-blue?style=flat&logo=linux&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-3.8-blue?style=flat&logo=notion&logoColor=white)
-![Devin](https://img.shields.io/badge/Devin-3.8.20-blue?style=flat&logo-devindesktop&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-2.23.1-blue?style=flat&logo=googleantigravity&logoColor=white)
-![GnuWin32](https://img.shields.io/badge/GnuWin32-3.81-blue?style=flat&logo=make&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-7.2.10-FCC624?style=flat&logo=linux&logoColor=black)
-![Raspberry Pi](https://img.shields.io/badge/RaspberryPi-12-A22846?style=flat&logo=raspberrypi&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-2.2.0-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![Anthropic](https://img.shields.io/badge/Anthropic-1.15.0-black?style=flat&logo=anthropic&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-496.0.0-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![Render](https://img.shields.io/badge/Render-1.0.0-000000?style=flat&logo=render&logoColor=white)
-![Read the Docs](https://img.shields.io/badge/ReadtheDocs-3.0.2-8CAAE6?style=flat&logo=readthedocs&logoColor=white)
+# My Toolbox 🧰
+
+Every single language, AI agent, developer tool, utility, creative suite, chess engine, and desktop app I use—plus a categorized archive of tools I've used in the past.
+
+### Daily Drivers & Core Stack
+* **VS Code** — Primary extensible code editor for everyday development
+* **Cursor** — AI-native code editor for rapid prototyping and refactoring
+* **Python** — Core language for scripting, automation, data, and backends
+* **Rust** — Systems programming language for high-performance CLI tools
+* **Docker** — Containerization platform for isolated dev environments
+* **PowerToys** — Essential Windows utilities (Command Palette, FancyZones, Peek)
+* **Raycast** — Fast keyboard-driven launcher and workflow manager
+* **Bitwarden** — Cross-platform, open-source password manager
+
+---
+
+## 🏗️ Languages, Runtimes & Package Managers
+
+### Languages I Use
+* **Arduino** — C/C++-based embedded programming for microcontrollers and hardware
+* **Python** — Primary language for scripting, AI/ML, automation, and backend APIs
+* **JavaScript** — Dynamic web scripting, browser automation, and full-stack apps
+* **TypeScript** — Statically typed JavaScript for scalable web and desktop applications
+* **Rust** — Memory-safe systems language for fast CLI utilities and engines
+* **C++** — High-performance native software, GUI apps, and engine development
+* **C** — Low-level systems programming and hardware-adjacent development
+* **Java** — Object-oriented programming and JVM ecosystem development
+* **Scala** — Functional and object-oriented JVM programming
+* **Ruby** — Expressive scripting and automation language
+* **R** — Statistical computing, data analysis, and visualization
+* **HTML5** — Semantic web markup and frontend structure
+* **Shell Script** — POSIX/Bash command-line automation and Linux scripting
+* **PowerShell** — Object-oriented Windows system administration and automation
+* **Batchfile** — Native Windows Command Prompt (`.bat`/`.cmd`) quick scripts
+* **SQL** — Relational database querying, schema design, and data management
+
+### Runtimes, Toolchains & Package Managers
+* **Python (`3.11`, `3.12`, `3.14`), IDLE & Python Install Manager** — Core scripting & backend runtimes
+* **`uv` & `pip`** — Ultra-fast Python package and project managers
+* **Jupyter** — Interactive computing notebooks
+* **Rust (`rustup`, `cargo`, `rust-analyzer`)** — Systems programming toolchain
+* **Java SE Development Kit 21 (JDK)** — Java development kit
+* **Scala CLI & Coursier** — Scala compiler & artifact fetcher
+* **Node.js, `npm`, `pnpm` & Next.js** — JavaScript runtimes, package managers, and React framework
+* **Deno** — Secure JavaScript/TypeScript runtime
+* **Bun** — Fast all-in-one JavaScript runtime
+* **GNU Make (`GnuWin32` & `ezwinports`)** — Build automation tool
+* **FLTK (Fast Light Toolkit)** — Cross-platform C++ GUI toolkit
+
+## ⏳ Languages I Want to Learn / Try
+* **Go** — Fast, concurrent cloud services and lightweight CLI tools
+* **Kotlin** — Modern JVM and native Android app development
+* **C#** — .NET desktop applications, Windows APIs, and game scripting
+* **PHP** — Server-side web development and legacy backend ecosystems
+* **Swift** — Apple ecosystem apps and modern compiled systems code
+* **Perl** — Classic text processing, regex manipulation, and sysadmin scripting
+* **Tcl** — Embeddable scripting language and Tk GUI prototyping
+* **Delphi** — Rapid native Windows desktop application development
+* **Julia** — High-performance numerical computing and scientific modeling
+* **Assembly** — Bare-metal CPU instructions and reverse engineering
+* **Pascal** — Structured, strongly typed classic programming
+* **Lua** — Lightweight embedded scripting for games and tool plugins
+* **Dart** — Cross-platform UI development with Flutter
+
+---
+
+### AI & LLM Tools
+* **Cursor & Antigravity IDE** — AI-first code editors
+* **Trae & Qoder** — AI-native IDEs
+* **Kiro, CodeBuddy, Lingma & Zencoder** — Agentic IDEs & coding assistants
+* **Claude & Claude Code** — Anthropic desktop & terminal AI coding agent
+* **Gemini & Gemini CLI** — Google desktop & terminal AI assistant
+* **Grok CLI, Qwen Code & MiniMax** — Terminal AI coding agents & LLM tools
+* **Ollama & Open WebUI** — Local LLM runner and web interface
+* **LM Studio, Jan & AnythingLLM** — Local GGUF model runner, offline chat & RAG workspace
+* **Perplexity & Comet** — AI research client and AI browser
+* **Devin & opencode** — AI software engineering & terminal coding agents
+* **Aider Desk, OpenHands & OpenClaw** — Open-source autonomous coding agents
+* **Rovo Dev, Forge, iFlow, Kode, Neovate, Pochi, Vibe & Zcode** — CLI AI software development agents
+* **Continue, Roo Code, Augment, Tabnine, Codeium & JetBrains Junie** — IDE AI coding extensions & pair programmers
+* **GitHub Copilot** — AI pair programmer
+* **CodeArts Doer, CodeMaker, CodeStudio, Bob, Adal, Mux, Ona, Pi, Reasonix, TerraMind, Hermes, Jazz, FX & Moxby** — AI agent & skill-compatible coding tools
+* **Snowflake Cortex / AI & Posit Assistant** — Data & scientific AI coding integrations
+* **TinyCloud & Inference.sh** — AI cloud & model inference runners
+* **Windows-Use & Thio's Universal Agent** — Desktop GUI automation agents
+* **MCPJam & AstrBot** — Model Context Protocol (MCP) testing & AI bot framework
+* **Replit** — Cloud IDE and AI app builder
+* **Sider & Brave Leo AI** — Browser AI assistants
+
+### IDEs, Code Editors & Version Control
+* **Visual Studio Code** — Primary extensible code editor
+* **Visual Studio Community 2022** — Full .NET & C++ IDE
+* **Arduino IDE** — Microcontroller & embedded IDE
+* **Git** — Distributed version control
+* **Git LFS** — Git Large File Storage
+* **GitHub Desktop** — Visual Git client
+* **GitHub CLI (`gh`)** — Official GitHub command-line tool
+* **Lazygit, Tig, Gitk & Git GUI** — Terminal and visual repository browsers for Git
+* **Notepad++** — Lightweight source code editor
+* **EmEditor** — High-speed large-file text editor
+* **Modern CSV** — Fast tabular CSV editor
+
+### Terminal & Modern CLI Stack
+* **Windows Terminal & PowerShell 7** — Modern tabbed terminal and cross-platform shell
+* **Starship** — Minimal, blazing-fast customizable prompt for any shell
+* **ripgrep (`rg`) & fzf** — Ultra-fast recursive regex search and command-line fuzzy finder
+* **bat & zoxide** — Syntax-highlighted `cat` clone and smarter `cd` command
+* **jq** — Lightweight command-line JSON processor
+
+### Containers, Virtualization, APIs & Cloud
+* **Docker Desktop** — Containerization platform
+* **kubectl** — Kubernetes command-line cluster management tool
+* **Windows Subsystem for Linux (WSL)** — Linux environment on Windows
+* **Oracle VirtualBox** — Type-2 hypervisor for virtual machines
+* **Windows Sandbox** — Lightweight isolated desktop environment
+* **Bruno** — Fast, offline, Git-friendly open-source API client
+* **ngrok** — Secure introspectable tunnels to localhost
+* **Supabase** — Open-source Postgres backend CLI
+* **Redocly** — OpenAPI/Swagger documentation & API CLI
+* **Sentry** — Application error monitoring & performance tracking
+* **Microsoft Azure Storage Explorer** — Cloud storage management GUI
+* **Oracle Cloud Infrastructure CLI (`oci`)** — Cloud management CLI
+
+### Databases, Networking, Security & Reverse Engineering
+* **DBeaver Community** — Universal multi-platform database tool
+* **DB Browser for SQLite** — Visual SQLite database manager
+* **Oracle SQL Developer** — Oracle database IDE
+* **Wireshark** — Network protocol and packet analyzer
+* **ImHex** — Hex editor for reverse engineers
+* **UPX** — Ultimate Packer for eXecutables
+* **PuTTY** — SSH and Telnet client
+* **WinSCP** — SFTP, FTP, WebDAV, and S3 client
+* **OpenSSH (`ssh`, `scp`, `sftp`)** — Command-line secure shell tools
+* **Shodan Terminal** — CLI for internet-connected device intelligence
+* **Playwright & WebDriver Manager (`wdm`)** — Automated browser testing & driver management
+* **cURL, Wget & Internet Archive CLI (`ia`)** — Command-line data transfer & archival utilities
+* **Bitwarden** — Open-source password manager
+* **KeePassXC** — Local encrypted password vault
+* **Proton VPN, Proton Mail, Proton Drive, Proton Pass, Proton Meet & Proton Authenticator** — Encrypted privacy suite
+* **GnuPG (GPG)** — OpenPGP encryption and signing suite
+* **Bitdefender & Bitdefender VPN** — Antivirus and VPN
+* **Zscaler** — Cloud-native zero-trust security and enterprise VPN client
+* **Pulse Secure** — Enterprise SSL VPN client
+
+### System Utilities, Power Tools & File Management
+* **Microsoft PowerToys & Command Palette** — FancyZones, PowerRename, Peek, ZoomIt, Advanced Paste, Color Picker, Crop & Lock, Mouse Without Borders
+* **Raycast & Flow Launcher** — Extensible keyboard launchers and command bars
+* **GlazeWM** — i3-inspired tiling window manager for Windows
+* **Sysinternals Suite** — Process Explorer, Autoruns, TCPView, and Windows diagnostic tools
+* **Everything** — Instant local file search engine
+* **WizTree** — High-speed disk space analyzer
+* **Wintoys** — Windows system optimizer and tweaker
+* **Chris Titus WinUtil** — Windows debloat & setup utility
+* **Mem Reduct** — Real-time RAM cleaner and monitor
+* **EarTrumpet** — Modern per-application volume control for Windows
+* **ShareX** — Open-source screen capture, GIF recorder, and OCR tool
+* **HWiNFO 64** — Hardware info and sensor diagnostics
+* **Revo Uninstaller** — Deep uninstaller and leftover cleaner
+* **CleanPro** — System cleaner utility
+* **Recuva** — Deleted file recovery tool
+* **Windows File Recovery (`WinFR`)** — Microsoft CLI data recovery
+* **TeraCopy** — Faster, checksum-verified file copier
+* **7-Zip & 7-Zip ZS** — File archivers with Zstandard support
+* **WinRAR** — Archive manager
+* **PeaZip** — Open-source file archiver
+* **QTTabBar** — Tabs and extensions for Windows File Explorer
+* **AutoHotkey v2** — Desktop scripting and hotkey automation
+* **Microsoft Power Automate** — Robotic process automation (RPA)
+* **WinCompose** — Compose-key utility for special characters
+* **Chocolatey** — Windows command-line package manager
+* **FolderLocker** — Folder encryption/locking utility
+* **DevTools** — Developer utility toolbox
+
+### Productivity, Time Tracking & Knowledge Management
+* **Obsidian** — Local-first Markdown knowledge base and note graph
+* **DevDocs** — Fast, offline API documentation browser
+* **ActivityWatch** — Automated, open-source time tracker
+* **WorkingHours** — Project and work-session time tracker
+* **SubTotal (GrandTotal)** — Invoicing and billing tool
+* **Cold Turkey Blocker** — Strict distraction and website blocker
+* **Redact** — Automated social media post/history cleaner
+* **WebCatalog** — Turn web apps into isolated desktop apps
+* **AtomicClock** — Desktop time & clock utility
+* **GeoPhoto** — Geotagged photo viewer and organizer
+* **Microsoft Family Safety** — Screen time and family device management
+
+### Web Browsers
+* **Brave** — Privacy-first Chromium browser
+* **Google Chrome (Stable, Beta & Dev)** — Primary web browsers
+* **LibreWolf** — Hardened, privacy-focused Firefox fork
+* **Opera** — Feature-rich Chromium browser
+* **Microsoft Edge** — Built-in Windows browser
+
+### Communication, Business & Remote Desktop
+* **WhatsApp Desktop** — Messaging client
+* **Superhuman** — High-speed keyboard-driven email client
+* **Mozilla Thunderbird** — Open-source email & RSS client
+* **Microsoft Teams** — Messaging & collaboration
+* **Zoom Workplace** — Video conferencing
+* **Cisco Webex** — Enterprise video meetings
+* **Microsoft Phone Link** — Android/PC notifications & sync
+* **Zoho** — Cloud business, email, and team collaboration suite
+* **Zendesk** — Customer support, ticketing, and helpdesk platform
+* **Salesforce** — Cloud CRM, sales, and enterprise workflow platform
+* **Citrix Workspace** — Virtual app and desktop client
+* **Chrome Remote Desktop** — Browser-based remote access
+* **TeamViewer** — Remote desktop support
+* **UltraViewer** — Lightweight remote desktop tool
+
+### Office, PDF & Cloud Storage
+* **Microsoft Office LTSC Professional Plus 2024** — Word, Excel, PowerPoint, Outlook, Access, Publisher, OneNote
+* **LibreOffice** — Open-source Writer, Calc, Impress, Draw, Base, Math
+* **WPS Office** — Office suite
+* **Notion** — All-in-one workspace & notes
+* **OneNote for Windows 10, Microsoft To Do & Sticky Notes** — Microsoft note & task apps
+* **Adobe Acrobat Reader & Adobe Reader 8** — PDF viewers
+* **Flip PDF Plus Pro** — Digital flipbook & PDF publisher
+* **Solid Documents** — PDF converter
+* **Google Drive** — Cloud drive sync client
+* **Dropbox** — Cloud file sync client
+* **MEGA (MEGAsync)** — Encrypted cloud storage sync
+* **Rclone & gdclone** — Command-line cloud sync tools
+* **iCloud for Outlook** — Apple calendar & contacts sync
+
+### Creative, Media & Reference
+* **Blender** — 3D modeling, animation, and rendering suite
+* **Krita** — Digital painting and illustration studio
+* **OBS Studio** — Screen recording and live streaming
+* **TechSmith Camtasia 2025** — Screen recorder and video editor
+* **HandBrake** — Open-source video transcoder and compressor
+* **Microsoft Clipchamp** — Video editor
+* **NCH Software** — Multimedia audio, video, and file conversion suite
+* **VLC Media Player** — Universal multimedia player
+* **Spotify** — Music streaming client
+* **SongRec** — Open-source audio & music recognition
+* **S Media Controls (SmartMediaPlayer)** — Media player & controls
+* **Paint 3D & Microsoft Paint** — Raster graphics & 3D editors
+* **Tux Paint & Tux Paint Stamps** — Drawing program
+* **Google Earth Pro** — 3D satellite & geospatial globe
+* **Microsoft Encarta Premium 2009 & Encarta Kids** — Classic digital encyclopedia
+
+### Chess Engines, Databases & Tournament Software ♟️
+* **Stockfish (v18 & AVX2)** — World-champion open-source chess engine
+* **Fairy-Stockfish** — Chess variant engine (largeboard/xiangqi/shogi)
+* **Leela Chess Zero (`lc0`)** — Neural-network chess engine
+* **Drawffyfish** — Custom chess bot and engine project
+* **En Croissant** — Modern open-source chess GUI and database manager (Rust/Tauri)
+* **ChessBase Reader (v14 & 2017)** — Chess database & game viewer
+* **ChessX** — Open-source chess database & analysis tool
+* **Scid vs PC** — Shane's Chess Information Database
+* **Lucas Chess** — Chess training, tactics & engine sparring suite
+* **Arena Chess GUI** — Engine tournament & analysis GUI
+* **Chessmaster Grandmaster Edition** — Classic Ubisoft chess suite
+* **ChessMentor** — Interactive chess coaching software
+* **HiresChess** — Chess GUI
+* **ChessBotX** — Chess move analysis bot
+* **DGT LiveChess** — Electronic chessboard broadcast software
+* **SwissManager** — Official FIDE tournament pairing program
+* **Syzygy Tablebase Downloader (`syzygy_manager`)** — Endgame tablebase manager
+* **Lichess Desktop** — Standalone Lichess client
+* **Chess.com Proctor** — Tournament anti-cheating & proctoring app
+
+### Games & Emulators 🎮
+* **osu!** — Rhythm game
+* **Minecraft** — Sandbox building game
+* **Geometry Dash** — Rhythm-based action platformer
+* **Four-in-a-Row & My Tic-Tac-Toe** — Classic board games
+* **BlueStacks & BlueStacks X** — Android emulator
+* **Google Play Games (Beta)** — Official Android games on PC
+* **Windows Subsystem for Android (WSA)** — Native Android app runtime
+
+---
+
+## 🕰️ Legacy & Previously Used Archive
+*Software recovered from registry (`MuiCache`) and folder footprints that I tested or used in the past and later uninstalled:*
+
+### Web Browsers
+* **Arc Browser** — Workspace-centric Chromium browser
+* **Mozilla Firefox** — Open-source Gecko web browser
+* **Tor Browser** — Onion-routed anonymous browser
+* **DuckDuckGo Browser** — Privacy-focused desktop browser
+* **Yandex Browser** — Chromium-based browser
+* **Hero Browser** — Web browser
+* **Y8 Browser** — Flash and web game browser
+
+### Development, Data & Reverse Engineering
+* **Anaconda3** — Python/R data science distribution
+* **SQL Server 2008 R2 Express** — Microsoft relational database engine
+* **HxD** — Fast binary and hex editor
+* **TestDisk & PhotoRec** — Partition recovery and file-carving utilities
+
+### Productivity, Office & Cloud
+* **ONLYOFFICE Desktop** — Open-source collaborative office suite
+* **MobiOffice** — Cross-platform office document suite
+* **Grammarly for Windows** — Desktop AI writing and grammar assistant
+* **Plagiarism Checker X** — Document originality and plagiarism scanner
+* **Kiwix** — Offline Wikipedia and documentation reader
+* **TeraBox** — Cloud storage desktop client
+* **Ninite** — Automated bulk Windows app installer
+* **uWidgets** — macOS-style desktop widgets for Windows
+
+### Creative & Media
+* **Descript** — AI audio and video editor
+* **Picasa** — Classic photo organizer and viewer
+* **Taschenlampe** — Screen flashlight utility
+
+### Communication & Security
+* **Skype & Skype for Business (Lync)** — Legacy messaging and VoIP clients
+* **Viber** — Messaging and VoIP desktop client
+* **Malwarebytes & AdwCleaner** — Anti-malware and adware removal tools
+* **Avast** — Antivirus protection
+* **Hola VPN** — Proxy VPN client
+
+### Games & Creative Coding
+* **Roblox & Roblox Studio** — Online game platform and 3D creation engine
+* **Scratch 3** — Visual block-based coding and game studio
+* **Tencent Game Downloader** — Game launcher
 
