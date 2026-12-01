@@ -15,7 +15,7 @@
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
 ![Batchfile](https://img.shields.io/badge/Batchfile-C1F12E?style=flat)
 ![SQL](https://img.shields.io/badge/SQL-CC292B?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Wolfram_Mathematica](https://img.shields.io/badge/Wolfram-Mathematica-DD1100?style=flat&logo=wolfram&logoClor=white)
+![Wolfram_Mathematica](https://img.shields.io/badge/Wolfram-DD1100?style=flat&logo=wolfram&logoClor=white)
 
 ## ⏳ Languages I Want to Learn / Try
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
