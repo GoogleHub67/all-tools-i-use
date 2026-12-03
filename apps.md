@@ -94,6 +94,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Arduino IDE** — Microcontroller & embedded IDE
 * **Git** — Distributed version control
 * **Git LFS** — Git Large File Storage
+* **GitHub Copilot** — AI-powered coding assistant for developers
 * **GitHub Desktop** — Visual Git client
 * **GitHub CLI (`gh`)** — Official GitHub command-line tool
 * **Lazygit, Tig, Gitk & Git GUI** — Terminal and visual repository browsers for Git
@@ -123,6 +124,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Oracle Cloud Infrastructure CLI (`oci`)** — Cloud management CLI
 
 ### Databases, Networking, Security & Reverse Engineering
+* **Anaconda3** — Fast data science Python and R distribution
 * **DBeaver Community** — Universal multi-platform database tool
 * **DB Browser for SQLite** — Visual SQLite database manager
 * **Oracle SQL Developer** — Oracle database IDE
@@ -150,6 +152,8 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Sysinternals Suite** — Process Explorer, Autoruns, TCPView, and Windows diagnostic tools
 * **Everything** — Instant local file search engine
 * **WizTree** — High-speed disk space analyzer
+* **HWiNFO (HWi)** — Real-time hardware and sensor monitoring
+* **CrystalDiskInfo** — Hard drive and SSD health utility
 * **Wintoys** — Windows system optimizer and tweaker
 * **Chris Titus WinUtil** — Windows debloat & setup utility
 * **Mem Reduct** — Real-time RAM cleaner and monitor
@@ -283,9 +287,9 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Yandex Browser** — Chromium-based browser
 * **Hero Browser** — Web browser
 * **Y8 Browser** — Flash and web game browser
+* **Chrome 87 Browser** — Legacy browser version for compatibility testing
 
 ### Development, Data & Reverse Engineering
-* **Anaconda3** — Python/R data science distribution
 * **SQL Server 2008 R2 Express** — Microsoft relational database engine
 * **HxD** — Fast binary and hex editor
 * **TestDisk & PhotoRec** — Partition recovery and file-carving utilities
@@ -316,4 +320,3 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Roblox & Roblox Studio** — Online game platform and 3D creation engine
 * **Scratch 3** — Visual block-based coding and game studio
 * **Tencent Game Downloader** — Game launcher
-
