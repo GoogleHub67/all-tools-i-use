@@ -111,6 +111,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 
 ### Containers, Virtualization, APIs & Cloud
 * **Docker Desktop** — Containerization platform
+* **Postman** — Collaborative platform for building and testing APIs
 * **kubectl** — Kubernetes command-line cluster management tool
 * **Windows Subsystem for Linux (WSL)** — Linux environment on Windows
 * **Oracle VirtualBox** — Type-2 hypervisor for virtual machines
@@ -126,8 +127,10 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 ### Databases, Networking, Security & Reverse Engineering
 * **Anaconda3** — Fast data science Python and R distribution
 * **DBeaver Community** — Universal multi-platform database tool
+* **Redis** — Ultra-fast open-source in-memory data structure store
 * **DB Browser for SQLite** — Visual SQLite database manager
 * **Oracle SQL Developer** — Oracle database IDE
+* **Wireshark** — Free network protocol analyzer for traffic inspection
 * **Wireshark** — Network protocol and packet analyzer
 * **ImHex** — Hex editor for reverse engineers
 * **UPX** — Ultimate Packer for eXecutables
@@ -150,6 +153,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Sysinternals Suite** — Process Explorer, Autoruns, TCPView, and Windows diagnostic tools
 * **Everything** — Instant local file search engine
 * **WizTree** — High-speed disk space analyzer
+* **Cryptomator** — Open-source client-side encryption for cloud storage files
 * **HWiNFO (HWi)** — Real-time hardware and sensor monitoring
 * **CrystalDiskInfo** — Hard drive and SSD health utility
 * **Wintoys** — Windows system optimizer and tweaker
