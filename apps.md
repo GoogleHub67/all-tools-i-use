@@ -14,28 +14,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 
 ---
 
-## 🏗️ Languages, Runtimes & Package Managers
-
-### Languages I Use
-* **Arduino** — C/C++-based embedded programming for microcontrollers and hardware
-* **Python** — Primary language for scripting, AI/ML, automation, and backend APIs
-* **JavaScript** — Dynamic web scripting, browser automation, and full-stack apps
-* **TypeScript** — Statically typed JavaScript for scalable web and desktop applications
-* **Rust** — Memory-safe systems language for fast CLI utilities and engines
-* **C++** — High-performance native software, GUI apps, and engine development
-* **C** — Low-level systems programming and hardware-adjacent development
-* **Java** — Object-oriented programming and JVM ecosystem development
-* **Scala** — Functional and object-oriented JVM programming
-* **Ruby** — Expressive scripting and automation language
-* **R** — Statistical computing, data analysis, and visualization
-* **HTML5** — Semantic web markup and frontend structure
-* **Shell Script** — POSIX/Bash command-line automation and Linux scripting
-* **PowerShell** — Object-oriented Windows system administration and automation
-* **Batchfile** — Native Windows Command Prompt (`.bat`/`.cmd`) quick scripts
-* **SQL** — Relational database querying, schema design, and data management
-* **Wolfram** — A powerful computational knowledge engine
-
-### Runtimes, Toolchains & Package Managers
+### 🏗️ Runtimes, Toolchains & Package Managers
 * **Python (`3.11`, `3.12`, `3.14`), IDLE & Python Install Manager** — Core scripting & backend runtimes
 * **`uv` & `pip`** — Ultra-fast Python package and project managers
 * **Jupyter** — Interactive computing notebooks
@@ -47,21 +26,6 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Bun** — Fast all-in-one JavaScript runtime
 * **GNU Make (`GnuWin32` & `ezwinports`)** — Build automation tool
 * **FLTK (Fast Light Toolkit)** — Cross-platform C++ GUI toolkit
-
-## ⏳ Languages I Want to Learn / Try
-* **Go** — Fast, concurrent cloud services and lightweight CLI tools
-* **Kotlin** — Modern JVM and native Android app development
-* **C#** — .NET desktop applications, Windows APIs, and game scripting
-* **PHP** — Server-side web development and legacy backend ecosystems
-* **Swift** — Apple ecosystem apps and modern compiled systems code
-* **Perl** — Classic text processing, regex manipulation, and sysadmin scripting
-* **Tcl** — Embeddable scripting language and Tk GUI prototyping
-* **Delphi** — Rapid native Windows desktop application development
-* **Julia** — High-performance numerical computing and scientific modeling
-* **Assembly** — Bare-metal CPU instructions and reverse engineering
-* **Pascal** — Structured, strongly typed classic programming
-* **Lua** — Lightweight embedded scripting for games and tool plugins
-* **Dart** — Cross-platform UI development with Flutter
 
 ---
 
