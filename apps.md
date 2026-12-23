@@ -130,8 +130,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Redis** — Ultra-fast open-source in-memory data structure store
 * **DB Browser for SQLite** — Visual SQLite database manager
 * **Oracle SQL Developer** — Oracle database IDE
-* **Wireshark** — Free network protocol analyzer for traffic inspection
-* **Wireshark** — Network protocol and packet analyzer
+* **Wireshark** — Free network protocol analyzer for capturing and inspecting network traffic
 * **ImHex** — Hex editor for reverse engineers
 * **UPX** — Ultimate Packer for eXecutables
 * **PuTTY** — SSH and Telnet client
@@ -153,6 +152,10 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Sysinternals Suite** — Process Explorer, Autoruns, TCPView, and Windows diagnostic tools
 * **Everything** — Instant local file search engine
 * **WizTree** — High-speed disk space analyzer
+* **ValiDrive** — Utility for checking the reported capacity and integrity of USB storage drives
+* **OPEMIZERDUCK** — Windows optimization utility
+* **Stardock Fences** — Desktop organization tool for grouping and managing icons
+* **Sandboxie Shell** — Windows interface for running applications in an isolated sandbox
 * **Cryptomator** — Open-source client-side encryption for cloud storage files
 * **HWiNFO (HWi)** — Real-time hardware and sensor monitoring
 * **CrystalDiskInfo** — Hard drive and SSD health utility
@@ -179,6 +182,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 
 ### Productivity, Time Tracking & Knowledge Management
 * **Obsidian** — Local-first Markdown knowledge base and note graph
+* **Zotero** — Reference manager for collecting, organizing, and citing research sources
 * **DevDocs** — Fast, offline API documentation browser
 * **ActivityWatch** — Automated, open-source time tracker
 * **WorkingHours** — Project and work-session time tracker
@@ -199,6 +203,8 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Superhuman** — High-speed keyboard-driven email client
 * **Mozilla Thunderbird** — Open-source email & RSS client
 * **Microsoft Teams** — Messaging & collaboration
+* **Discord** — Voice, video, and text communication platform
+* **Slack** — Team messaging and collaboration platform
 * **Zoom Workplace** — Video conferencing
 * **Microsoft Phone Link** — Android/PC notifications & sync
 * **Chrome Remote Desktop** — Browser-based remote access
@@ -230,6 +236,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **NCH Software** — Multimedia audio, video, and file conversion suite
 * **VLC Media Player** — Universal multimedia player
 * **Spotify** — Music streaming client
+* **QGIS** — Open-source geographic information system for mapping and spatial analysis
 * **SongRec** — Open-source audio & music recognition
 * **S Media Controls (SmartMediaPlayer)** — Media player & controls
 * **Paint 3D & Microsoft Paint** — Raster graphics & 3D editors
