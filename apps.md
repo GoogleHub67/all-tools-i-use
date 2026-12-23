@@ -153,7 +153,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Everything** — Instant local file search engine
 * **WizTree** — High-speed disk space analyzer
 * **ValiDrive** — Utility for checking the reported capacity and integrity of USB storage drives
-* **OPEMIZERDUCK** — Windows optimization utility
+* **OptimizerDuck** — Windows optimization utility
 * **Stardock Fences** — Desktop organization tool for grouping and managing icons
 * **Sandboxie Shell** — Windows interface for running applications in an isolated sandbox
 * **Cryptomator** — Open-source client-side encryption for cloud storage files
