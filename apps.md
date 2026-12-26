@@ -181,7 +181,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Opera** — Feature-rich Chromium browser
 * **Microsoft Edge** — Built-in Windows browser
 
-### Communication, Business & Remote Desktop
+### Communication & Remote Desktop
 * **WhatsApp Desktop** — Messaging client
 * **Superhuman** — High-speed keyboard-driven email client
 * **Mozilla Thunderbird** — Open-source email & RSS client
@@ -201,7 +201,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **WPS Office** — Office suite
 * **Notion** — All-in-one workspace & notes
 * **OneNote for Windows 10, Microsoft To Do & Sticky Notes** — Microsoft note & task apps
-* **Adobe Acrobat Reader & Adobe Reader 8** — PDF viewers
+* **Adobe Acrobat Reader** — PDF viewer
 * **Flip PDF Plus Pro** — Digital flipbook & PDF publisher
 * **Solid Documents** — PDF converter
 * **Google Drive** — Cloud drive sync client
@@ -307,7 +307,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Taschenlampe** — Screen flashlight utility
 
 ### Communication & Security
-* **Skype & Skype for Business (Lync)** — Legacy messaging and VoIP clients
+* **Skype** — Legacy messaging and VoIP client
 * **Viber** — Messaging and VoIP desktop client
 * **Malwarebytes & AdwCleaner** — Anti-malware and adware removal tools
 * **Avast** — Antivirus protection
