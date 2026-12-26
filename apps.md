@@ -40,6 +40,11 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Ollama & Open WebUI** — Local LLM runner and web interface
 * **LM Studio, Jan & AnythingLLM** — Local GGUF model runner, offline chat & RAG workspace
 * **Perplexity & Comet** — AI research client and AI browser
+* **Manus** — General-purpose AI agent with a Windows and macOS desktop app
+* **Grok Bot** — xAI's cross-platform desktop and mobile AI assistant
+* **StrixApp** — Desktop workspace for coordinating coding agents across local and remote machines
+* **Runable** — General-purpose AI agent with macOS, iOS, Android, and web apps (Windows listed as coming soon)
+* **ChatGPT Desktop & Skydive** — ChatGPT desktop client and its integrated computer-use interface
 * **Devin & opencode** — AI software engineering & terminal coding agents
 * **Aider Desk, OpenHands & OpenClaw** — Open-source autonomous coding agents
 * **Rovo Dev, Forge, iFlow, Kode, Neovate, Pochi, Vibe & Zcode** — CLI AI software development agents
@@ -209,6 +214,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Figma** — Collaborative interface and product-design application (desktop client)
 * **DaVinci Resolve** — Professional video editing, color grading, visual effects, and audio post-production suite
 * **GIMP** — Open-source raster image editor
+* **Photopea** — Browser-based image editor, also installable as a progressive web app (PWA)
 * **Audacity** — Open-source audio recording and editing application
 * **Inkscape** — Vector graphics editor
 * **LMMS** — Digital audio workstation for music production
