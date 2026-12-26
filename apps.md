@@ -21,6 +21,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Rust (`rustup`, `cargo`, `rust-analyzer`)** — Systems programming toolchain
 * **Java SE Development Kit 21 (JDK)** — Java development kit
 * **Scala CLI & Coursier** — Scala compiler & artifact fetcher
+* **Go** — Compiled programming language and development toolchain
 * **Node.js, `npm`, `pnpm` & Next.js** — JavaScript runtimes, package managers, and React framework
 * **Deno** — Secure JavaScript/TypeScript runtime
 * **Bun** — Fast all-in-one JavaScript runtime
@@ -119,7 +120,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **ValiDrive** — Utility for checking the reported capacity and integrity of USB storage drives
 * **OptimizerDuck** — Windows optimization utility
 * **Stardock Fences** — Desktop organization tool for grouping and managing icons
-* **Sandboxie Shell** — Windows interface for running applications in an isolated sandbox
+* **Sandboxie-Plus** — Sandbox-based isolation for running applications in a separate environment
 * **Cryptomator** — Open-source client-side encryption for cloud storage files
 * **HWiNFO (HWi)** — Real-time hardware and sensor monitoring
 * **CrystalDiskInfo** — Hard drive and SSD health utility
