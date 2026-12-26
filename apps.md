@@ -68,6 +68,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Modern CSV** — Fast tabular CSV editor
 
 ### Terminal & Modern CLI Stack
+* **WinGet Create** — Command-line tool for creating and submitting WinGet package manifests
 * **Windows Terminal & PowerShell 7** — Modern tabbed terminal and cross-platform shell
 * **Starship** — Minimal, blazing-fast customizable prompt for any shell
 * **ripgrep (`rg`) & fzf** — Ultra-fast recursive regex search and command-line fuzzy finder
@@ -75,6 +76,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **jq** — Lightweight command-line JSON processor
 
 ### Containers, Virtualization, APIs & Cloud
+* **n8n** — Self-hostable workflow automation platform with visual workflows and integrations
 * **Docker Desktop** — Containerization platform
 * **Postman** — Collaborative platform for building and testing APIs
 * **kubectl** — Kubernetes command-line cluster management tool
@@ -90,6 +92,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Oracle Cloud Infrastructure CLI (`oci`)** — Cloud management CLI
 
 ### Databases, Networking, Security & Reverse Engineering
+* **Mem0** — Open-source memory layer and developer toolkit for AI applications
 * **Anaconda3** — Fast data science Python and R distribution
 * **DBeaver Community** — Universal multi-platform database tool
 * **Redis** — Ultra-fast open-source in-memory data structure store
@@ -111,6 +114,14 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **Bitdefender & Bitdefender VPN** — Antivirus and VPN
 
 ### System Utilities, Power Tools & File Management
+* **System Informer** — Advanced Windows process, service, performance, and system-monitoring utility
+* **Free Download Manager** — Download manager with browser integration and download acceleration
+* **Total Commander** — Dual-pane file manager for Windows
+* **MSI Afterburner** — Graphics-card monitoring and configuration utility
+* **LocalSend** — Cross-platform local-network file sharing
+* **Syncthing** — Peer-to-peer continuous file synchronization
+* **KDE Connect** — Connects and integrates phones and computers across devices
+* **Parsec** — Low-latency remote desktop and game-streaming client
 * **Microsoft PowerToys & Command Palette** — FancyZones, PowerRename, Peek, ZoomIt, Advanced Paste, Color Picker, Crop & Lock, Mouse Without Borders
 * **Raycast & Flow Launcher** — Extensible keyboard launchers and command bars
 * **GlazeWM** — i3-inspired tiling window manager for Windows
@@ -146,6 +157,8 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **DevTools** — Developer utility toolbox
 
 ### Productivity, Time Tracking & Knowledge Management
+* **Calibre** — E-book library manager, converter, and reader
+* **Joplin** — Open-source note-taking and Markdown notebook application
 * **Obsidian** — Local-first Markdown knowledge base and note graph
 * **Zotero** — Reference manager for collecting, organizing, and citing research sources
 * **DevDocs** — Fast, offline API documentation browser
@@ -177,6 +190,7 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **UltraViewer** — Lightweight remote desktop tool
 
 ### Office, PDF & Cloud Storage
+* **PDF24 Creator** — Windows PDF creation, conversion, and utility suite
 * **Microsoft Office LTSC Professional Plus 2024** — Word, Excel, PowerPoint, Outlook, Access, Publisher, OneNote
 * **LibreOffice** — Open-source Writer, Calc, Impress, Draw, Base, Math
 * **WPS Office** — Office suite
@@ -192,6 +206,18 @@ Every single language, AI agent, developer tool, utility, creative suite, chess 
 * **iCloud for Outlook** — Apple calendar & contacts sync
 
 ### Creative, Media & Reference
+* **Figma** — Collaborative interface and product-design application (desktop client)
+* **DaVinci Resolve** — Professional video editing, color grading, visual effects, and audio post-production suite
+* **GIMP** — Open-source raster image editor
+* **Audacity** — Open-source audio recording and editing application
+* **Inkscape** — Vector graphics editor
+* **LMMS** — Digital audio workstation for music production
+* **Shotcut** — Open-source video editor
+* **Affinity** — Creative suite for photo editing, vector design, and page layout
+* **FreeCAD** — Parametric 3D CAD modeler
+* **Ardour** — Digital audio workstation for recording, editing, and mixing
+* **Scribus** — Desktop publishing and page-layout application
+* **Kdenlive** — Open-source non-linear video editor
 * **Blender** — 3D modeling, animation, and rendering suite
 * **Krita** — Digital painting and illustration studio
 * **OBS Studio** — Screen recording and live streaming
